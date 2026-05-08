@@ -1,5 +1,11 @@
 # news items
 items:
+  - date: '05/2026'
+    content: 'Our paper "Postive-Unlabeled Learning with Extreme Scarcity of Labeled Positives" has been accepted by International Conference on Machine Learning (ICML), 2026 (第一作者, <strong>CCF-A</strong>)!'
+
+  - date: '05/2026'
+    content: 'Our paper "Label Confidence Recovery with High-order Label Correlation in Partial Multi-label Learning" has been accepted by International Joint Conference on Artificial Intelligence (IJCAI), 2026 (第一作者, <strong> CCF-A</strong> at submission)!' 
+  
   - date: '12/2025'
     content: ' Congratulations！！！ 🎉🎉🎉入选2025年<strong>中国科协青年科技人才培育工程博士生专项计划 !!!</strong> 托举学会：<strong>中国计算机学会</strong>'
   
