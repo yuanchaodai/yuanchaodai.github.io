@@ -1,5 +1,9 @@
 # news items
 items:
+  
+  - date: '08/2026'
+    content: 'Our paper "Weakly-supervised Learning with Partial Multi-Labels by Leveraging Dual Label Correlation Perspectives" has been accepted by Transactions on Knowledge Discovery from Data (TKDD), 2026 (除导师外第一作者, <strong>SCI 一区</strong>)!'
+  
   - date: '05/2026'
     content: 'Our paper "Postive-Unlabeled Learning with Extreme Scarcity of Labeled Positives" has been accepted by International Conference on Machine Learning (ICML), 2026 (第一作者, <strong>CCF-A</strong>)!'
 
