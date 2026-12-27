@@ -1,8 +1,10 @@
 # news items
 items:
-  
+  - date: '12/2026'
+    content: 'Our paper "Partial Multi-label Learning with Joint Heterogeneous Graph Learning" has been accepted by Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026 (第一作者, <strong>CCF-A IF=18.6！</strong>)!'
+    
   - date: '08/2026'
-    content: 'Our paper "Weakly-supervised Learning with Partial Multi-Labels by Leveraging Dual Label Correlation Perspectives" has been accepted by Transactions on Knowledge Discovery from Data (TKDD), 2026 (除导师外第一作者, <strong>SCI 一区</strong>)!'
+    content: 'Our paper "Weakly-supervised Learning with Partial Multi-Labels by Leveraging Dual Label Correlation Perspectives" has been accepted by Transactions on Knowledge Discovery from Data (TKDD), 2026 (除导师外第一作者, <strong>JCR 一区/CCF-B </strong>)!'
   
   - date: '05/2026'
     content: 'Our paper "Postive-Unlabeled Learning with Extreme Scarcity of Labeled Positives" has been accepted by International Conference on Machine Learning (ICML), 2026 (第一作者, <strong>CCF-A</strong>)!'
